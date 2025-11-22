@@ -1,2 +1,1 @@
-# Graphics
-Sage web
+# My Graphics Project
